@@ -1,0 +1,30 @@
+{
+  "name": "magpie-agent-openclaude",
+  "version": "0.1.0",
+  "description": "OpenClaude (@twigpine/openclaude) as a magpie agent: pick any magpie model for OpenClaude on the Agents page using its native Anthropic Messages protocol",
+  "type": "module",
+  "magpie": {
+    "agent": "./openclaude.agent.js",
+    "name": "OpenClaude agent for magpie"
+  },
+  "files": [
+    "openclaude.agent.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-agent",
+    "openclaude",
+    "llm-gateway"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aermberry/magpie-agent-openclaude.git"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}
